@@ -43,7 +43,8 @@ warm-ink-design-system/
    - **Flutter**：引入 `starters/flutter/warm_ink_design_system.dart`
 
 ### 本地 / 在线预览
-直接用浏览器打开 [`demo/index.html`](demo/index.html) 即可体验全部核心组件、5 套强调色预设与浅色/深色模式切换（也支持在仓库 Settings → Pages 中开启 GitHub Pages 在线预览）。
+- **在线预览**：https://yitian-builds.github.io/warm-ink-design-system/
+- **本地预览**：直接用浏览器打开 [`demo/index.html`](demo/index.html) 即可体验全部核心组件、5 套强调色预设与浅色/深色模式切换。
 
 ---
 
