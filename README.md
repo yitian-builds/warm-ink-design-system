@@ -13,13 +13,17 @@
 warm-ink-design-system/
 ├── README.md                              # 本说明
 ├── DESIGN_LANGUAGE.md                     # 完整设计语言规范（含 §0 项目覆盖卡与跨品类适配）
+├── demo/
+│   └── index.html                         # 零依赖交互式预览页（可实时切换 5 套强调色与深浅模式）
 ├── prompts/
 │   └── ai-design-prompt.md                # 可直接贴进 CLAUDE.md / AGENTS.md / .cursor/rules 的规则
 └── starters/
     ├── web-tailwind/
     │   └── warm-ink.css                   # Tailwind CSS v4 + CSS Variables 起始模板
-    └── ios-swiftui/
-        └── WarmInkDesignSystem.swift      # SwiftUI（iOS 17+ / macOS 14+）单文件起始模板
+    ├── ios-swiftui/
+    │   └── WarmInkDesignSystem.swift      # SwiftUI（iOS 17+ / macOS 14+）单文件起始模板
+    └── flutter/
+        └── warm_ink_design_system.dart    # Flutter（Material 3）单文件起始模板
 ```
 
 ---
@@ -36,6 +40,10 @@ warm-ink-design-system/
 3. 引入对应平台的起始模板：
    - **Web / Tailwind v4**：引入 `starters/web-tailwind/warm-ink.css`
    - **iOS / macOS SwiftUI**：拖入 `starters/ios-swiftui/WarmInkDesignSystem.swift`
+   - **Flutter**：引入 `starters/flutter/warm_ink_design_system.dart`
+
+### 本地 / 在线预览
+直接用浏览器打开 [`demo/index.html`](demo/index.html) 即可体验全部核心组件、5 套强调色预设与浅色/深色模式切换（也支持在仓库 Settings → Pages 中开启 GitHub Pages 在线预览）。
 
 ---
 
